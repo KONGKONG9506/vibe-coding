@@ -207,7 +207,7 @@ export default function Home() {
           </div>
           <div className="mx-auto mt-16 max-w-xl">
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-              <Card asChild className="cursor-pointer transition-shadow hover:shadow-lg">
+              <Card className="cursor-pointer transition-shadow hover:shadow-lg">
                 <a href="mailto:your-email@example.com" className="flex flex-col items-center p-6 text-center">
                   <Mail className="mb-4 h-8 w-8 text-primary" />
                   <CardTitle className="text-2xl">이메일</CardTitle>
@@ -216,7 +216,7 @@ export default function Home() {
                   </CardDescription>
                 </a>
               </Card>
-              <Card asChild className="cursor-pointer transition-shadow hover:shadow-lg">
+              <Card className="cursor-pointer transition-shadow hover:shadow-lg">
                 <a
                   href="https://github.com"
                   target="_blank"
